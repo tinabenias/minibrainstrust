@@ -1,0 +1,22 @@
+# Dependencies and build output (Netlify builds mbt-website_1/ itself)
+node_modules/
+dist/
+.astro/
+.netlify/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Mac and editor junk
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.log
+
+# Claude Code local settings
+.claude/settings.local.json
